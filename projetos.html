@@ -1,47 +1,191 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Projetos </title>
-    <link rel="stylesheet" href="index.css">
 
+    <title>Projetos | Carolina Enya</title>
+
+    <link rel="stylesheet" href="index.css">
 </head>
+
 <body>
 
-    <div class="title">
-        <h1> Carolina Enya Diniz Pereira </h1>
-        <p> Desenvolvedora Front-end no Programa Trilhas </p>
-        <img src="images/carol.jpg" alt="Uma imagem da Carol">
+    <header class="cabecalho">
+        <a href="index.html" class="logo">carolina.enya</a>
 
-    </div>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="informacoes.html">Sobre mim</a>
+            <a href="projetos.html" class="pagina-atual">Projetos</a>
+        </nav>
+    </header>
 
-    <div class="projetos">
-        <div class="caixa">
-            <p> Sistema Gerenciador de Games</p>
-            <img src="images/vaca.jpg" alt="Imagem do projeto"> 
-            <a href="https://github.com/kurol-ctrl/Sistema-Gerenciador-de-Games" target="_blank" rel="noopener noreferrer"> Acessar projeto ➼ </a>
-        </div>
-        <div class="caixa">
-            <p>  Aprendendo a linguagem JavaScript</p>
-            <img src="images/gato.jpg" alt="Imagem do projeto"> 
-            <a href="https://github.com/kurol-ctrl/Aprendendo-JS" target="_blank" rel="noopener noreferrer"> Acessar projeto ➼ </a>
-        </div>
-        <div class="caixa">
-            <p>Desafio do Joguinho do Bombeirinho</p>
-            <img src="images/peixes.jpg" alt="Imagem do projeto"> 
-            <a href="https://github.com/kurol-ctrl/Joguinho-do-Bombeirinho" target="_blank" rel="noopener noreferrer"> Acessar projeto ➼ </a>
-        </div>
+    <main class="projetos-container">
 
-    </div>
-    
-    <a href="index.html"> Clique aqui para voltar a página inicial. </a>
+        <section class="projetos-introducao">
+            <p class="subtitulo">MEU TRABALHO</p>
+
+            <h1>
+                Ideias que se transformam
+                <span>em projetos.</span>
+            </h1>
+
+            <p>
+                Uma coleção de experiências, aprendizados e projetos
+                desenvolvidos ao longo da minha trajetória com tecnologia.
+            </p>
+        </section>
+
+
+        <section class="galeria-projetos">
+
+            <!-- PROJETO 1 -->
+
+            <article class="projeto-card">
+                <div class="projeto-imagem">
+                    <img src="images/vaca.jpg"
+                         alt="Sistema Gerenciador de Games">
+                </div>
+
+                <div class="projeto-conteudo">
+                    <span class="projeto-categoria">01 / PROGRAMAÇÃO</span>
+
+                    <h2>Sistema Gerenciador de Games</h2>
+
+                    <p>
+                        Projeto desenvolvido para praticar lógica de
+                        programação, organização de dados e manipulação
+                        de informações utilizando JavaScript.
+                    </p>
+
+                    <div class="projeto-tags">
+                        <span>JavaScript</span>
+                        <span>Node.js</span>
+                    </div>
+
+                    <a href="https://github.com/kurol-ctrl/Sistema-Gerenciador-de-Games"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Ver projeto no GitHub ↗
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- PROJETO 2 -->
+
+            <article class="projeto-card">
+                <div class="projeto-imagem">
+                    <img src="images/gato.jpg"
+                         alt="Exercícios de JavaScript">
+                </div>
+
+                <div class="projeto-conteudo">
+                    <span class="projeto-categoria">02 / APRENDIZADO</span>
+
+                    <h2>Aprendendo JavaScript</h2>
+
+                    <p>
+                        Coleção de exercícios e experimentações
+                        desenvolvidos durante meu processo de
+                        aprendizagem da linguagem JavaScript.
+                    </p>
+
+                    <div class="projeto-tags">
+                        <span>JavaScript</span>
+                    </div>
+
+                    <a href="https://github.com/kurol-ctrl/Aprendendo-JS"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Ver projeto no GitHub ↗
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- PROJETO 3 -->
+
+            <article class="projeto-card">
+                <div class="projeto-imagem">
+                    <img src="images/peixes.jpg"
+                         alt="Joguinho do Bombeirinho">
+                </div>
+
+                <div class="projeto-conteudo">
+                    <span class="projeto-categoria">03 / DESENVOLVIMENTO WEB</span>
+
+                    <h2>Joguinho do Bombeirinho</h2>
+
+                    <p>
+                        Uma pequena experiência interativa desenvolvida
+                        com HTML, utilizando páginas e links para criar
+                        uma narrativa com escolhas.
+                    </p>
+
+                    <div class="projeto-tags">
+                        <span>HTML</span>
+                    </div>
+
+                    <a href="https://github.com/kurol-ctrl/Joguinho-do-Bombeirinho"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Ver projeto no GitHub ↗
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- PROJETO 4 -->
+
+            <article class="projeto-card">
+                <div class="projeto-imagem">
+                    <img src="images/forms.jpg"
+                        alt="Formulário">
+                </div>
+
+                <div class="projeto-conteudo">
+                    <span class="projeto-categoria">04 / DESAFIO 2</span>
+
+                    <h2>Formulário com validação</h2>
+
+                    <p>
+                        Desenvolvimento de um formulário utilizando
+                        HTML e CSS, com validações implementadas
+                        em JavaScript.
+                    </p>
+
+                    <div class="projeto-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <a href="https://github.com/kurol-ctrl/desafio-formulario"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Ver projeto no GitHub ↗
+                    </a>
+                </div>
+            </article>
+
+        </section>
+
+    </main>
+
 
     <footer>
-        <a href="https://github.com/kurol-ctrl" target="_blank" rel="noopener noreferrer">
-            <img src="images/github-icon.svg" alt="Ícone do GitHub">
+        <a href="https://github.com/kurol-ctrl"
+           target="_blank"
+           rel="noopener noreferrer">
+            <img src="images/github-icon.svg" alt="GitHub">
         </a>
+
+        <p>Desenvolvido por Carolina Enya © 2026</p>
     </footer>
-    
+
 </body>
 </html>
